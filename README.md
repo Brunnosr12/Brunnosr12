@@ -2,7 +2,7 @@
 
 ### Contabilidade | Desenvolvimento de Software | Automação | Análise de Dados
 
-Sou **Brunno Rodrigues**, contador com mais de 14 anos de experiência na área contábil e financeira, atualmente ampliando minha atuação profissional por meio da graduação em **Análise e Desenvolvimento de Sistemas (ADS)**.
+Sou **Brunno Rodrigues**, contador com mais de 14 anos de experiência na área contábil e financeira, atualmente ampliando minha atuação profissional ao agregar tecnicas de desenvolvimento e  automacao.
 
 Minha trajetória em tecnologia começou com uma necessidade prática: encontrar soluções mais eficientes para problemas reais enfrentados no ambiente corporativo.
 
