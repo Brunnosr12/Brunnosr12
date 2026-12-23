@@ -1,4 +1,3 @@
- # Olá, seja bem-vindo ao meu GitHub! 👋
 
 ### Contabilidade | Desenvolvimento de Software | Automação | Análise de Dados
 
